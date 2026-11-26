@@ -1,6 +1,6 @@
 {
-  "short_name": "React App",
-  "name": "Create React App Sample",
+  "short_name": "Employee Portal",
+  "name": "Employee Portal",
   "icons": [
     {
       "src": "favicon.ico",
